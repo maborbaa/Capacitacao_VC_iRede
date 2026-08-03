@@ -20,4 +20,5 @@ Thumbs.db
 
 # Configurações locais do VS Code
 .vscode/
-EOF
+EOFPRATICA.code-workspace
+requirements_backup.txt
